@@ -1,0 +1,13 @@
+{
+  "RSuccess": true,
+  "RValue": null,
+  "RMessage": "OK",
+  "items": [],
+  "total": {
+    "price": 0,
+    "amount": 0
+  },
+  "session": {
+    "ransu": "abcdefghijklABCDEFGHIJKL12354678"
+  }
+}

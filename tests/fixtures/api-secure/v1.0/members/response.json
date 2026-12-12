@@ -1,0 +1,37 @@
+{
+  "RSuccess": true,
+  "RValue": null,
+  "RMessage": "OK",
+  "member": {
+    "email": "username@email.com",
+    "lname": "lastname",
+    "fname": "firstname",
+    "country": {
+      "id": "000",
+      "name": "countryname"
+    },
+    "tax_code": null,
+    "zip": "12345",
+    "state": "state",
+    "city": "city",
+    "address": "1234 st.",
+    "taddress": null,
+    "tel": "1234567890",
+    "sex": null,
+    "birth": null,
+    "image_adult_accept": 0,
+    "auto_matome": 1,
+    "gmo_card_seq": null,
+    "point": 0,
+    "rank": 1,
+    "usr_memo": null,
+    "blacklist_lv": 0,
+    "blacklist_limit_start": null,
+    "blacklist_limit_end": null,
+    "blacklist_limit_msg": null,
+    "prcr_start_datetime": null,
+    "prcr_disp_button": 0,
+    "prcr_perfomed": 0,
+    "prcr_message": null
+  }
+}

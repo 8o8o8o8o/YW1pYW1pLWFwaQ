@@ -1,0 +1,13 @@
+{
+  "RSuccess": true,
+  "RValue": null,
+  "RMessage": "OK",
+  "login": {
+    "token": "abcdefghijklABCDEFGHIJKL12354678/vabcdABCD1234/IA1Bc+abcdefgBCDEFG1234567/MWp/abcdefghiABCDEFGHI123546789=",
+    "direction_id": 1234567890
+  },
+  "session": {
+    "mcode": "1234567890",
+    "ransu": "abcdefghijklABCDEFGHIJKL12354678"
+  }
+}

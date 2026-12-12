@@ -1,0 +1,41 @@
+{
+  "RSuccess": true,
+  "RValue": null,
+  "RMessage": "OK",
+  "address_books": [
+    {
+      "id": 123456,
+      "address_name": "address #1",
+      "add_lname": "lastname",
+      "add_fname": "firstname",
+      "add_zip": "12345",
+      "add_country": {
+        "id": "123",
+        "name": "countryname"
+      },
+      "add_tax_code": null,
+      "add_state": "state",
+      "add_city": "city",
+      "add_address": "1234 street",
+      "add_taddress": "apt. 123",
+      "add_tel": "1234567890"
+    },
+    {
+      "id": 789012,
+      "address_name": "address #1",
+      "add_lname": "lastname",
+      "add_fname": "firstname",
+      "add_zip": "12345",
+      "add_country": {
+        "id": "123",
+        "name": "countryname"
+      },
+      "add_tax_code": null,
+      "add_state": "state",
+      "add_city": "city",
+      "add_address": "1234 st.",
+      "add_taddress": "apt 123",
+      "add_tel": "1234567890"
+    }
+  ]
+}

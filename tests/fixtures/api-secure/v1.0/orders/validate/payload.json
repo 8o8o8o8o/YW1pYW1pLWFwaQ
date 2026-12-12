@@ -1,0 +1,17 @@
+{
+  "lang": "eng",
+  "payment_method": 9,
+  "shipping_method": 19,
+  "shipping_address_type": 2,
+  "orders": [
+    {
+      "display_order": 1,
+      "point_input": 0
+    },
+    {
+      "display_order": 2,
+      "point_input": 0
+    }
+  ],
+  "direction_id": 502641205
+}

@@ -1,0 +1,13 @@
+[project]
+name = "amiami"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "browsercookie==0.8.2",
+    "curl-adapter==1.2.3",
+    "curl-cffi>=0.16.3",
+    "msgspec==0.23.0",
+    "pyrate-limiter==4.6.0",
+    "pytest==9.2.0",
+    "requests>=2.34.2",
+]
